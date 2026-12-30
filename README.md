@@ -44,6 +44,16 @@ claude plugin install stage-pipeline@anastasiia-kit --scope project
 
 Then run `/stage-pipeline:setup` in the project.
 
+### Copy into the project (Claude Code on the web)
+
+Claude Code on the web may not install plugins from project settings. Copy the orchestrator into the project instead:
+
+```
+node scripts/vendor.mjs ../my-project
+```
+
+It writes the skills to `.claude/skills/` (so the command is `/pipeline`), the roles to `.claude/agents/`, the hooks and their tests to `.claude/hooks/stage-pipeline/`, wires the hooks into `.claude/settings.json` and removes the plugin entries there so nothing runs twice. Running it again updates the copy in place.
+
 ## `.claude/pipeline.json`
 
 | Field | Default | Meaning |
