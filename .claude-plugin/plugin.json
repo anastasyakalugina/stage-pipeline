@@ -1,0 +1,25 @@
+{
+  "name": "stage-pipeline",
+  "displayName": "Stage Pipeline",
+  "version": "0.1.0",
+  "description": "An orchestrator for building a product in stages: /pipeline, six role subagents, stage gates, and hooks that enforce the project's rules on every tool call.",
+  "author": {
+    "name": "Anastasiia Kaluhina",
+    "url": "https://github.com/anastasyakalugina"
+  },
+  "repository": "https://github.com/anastasyakalugina/stage-pipeline",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "orchestrator",
+    "hooks",
+    "qa",
+    "subagents"
+  ],
+  "network": {
+    "hosts": [
+      "api.github.com",
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "anastasiia-kit",
+  "description": "Anastasiia Kaluhina's Claude Code plugins",
+  "owner": { "name": "Anastasiia Kaluhina", "url": "https://github.com/anastasyakalugina" },
+  "plugins": [
+    {
+      "name": "stage-pipeline",
+      "source": "./",
+      "description": "Build a product in stages with /pipeline, role subagents, stage gates and rule-enforcing hooks.",
+      "category": "workflow"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "owner": "Anastasiia",
+  "language": "ru",
+  "repo": "owner/repo",
+  "preview": "https://repo-git-{branch}-team.vercel.app",
+  "protectedBranches": ["main"],
+  "stageBranchPattern": "^stage-\\d+",
+  "checks": ["npm run lint", "npm test"],
+  "docs": {
+    "progress": "docs/PROGRESS.md",
+    "decisions": "docs/DECISIONS.md",
+    "pipeline": "docs/PIPELINE.md",
+    "placeholders": "docs/PLACEHOLDERS.md"
+  },
+  "code": {
+    "paths": ["^src/", "^api/"],
+    "tests": ["\\.test\\.[cm]?[jt]sx?$", "(^|/)test_[^/]+\\.py$"],
+    "ignore": ["\\.md$", "^docs/"]
+  },
+  "requireTests": true,
+  "protectedData": [
+    { "table": "children", "label": "children", "allowedColumns": ["family_id", "name", "age"], "migrations": "^supabase/.*\\.sql$" }
+  ],
+  "placeholderPattern": "\\[([A-Z][A-Z _]+)\\]",
+  "needsApproval": ["merging into main", "production deploys", "messages to real users"]
+}
